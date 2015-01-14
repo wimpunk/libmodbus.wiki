@@ -11,5 +11,5 @@ Those two commits allow modbus communication using RS485 cape.
 
 To talk about:
 
-https://github.com/stephane/libmodbus/pull/139
-https://groups.google.com/forum/#!topic/libmodbus/GH_W4JKKydk
+* https://github.com/stephane/libmodbus/pull/139
+* https://groups.google.com/forum/#!topic/libmodbus/GH_W4JKKydk
